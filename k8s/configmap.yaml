@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: streamguard-config
+  labels:
+    app: streamguard
+data:
+  SG_CB_FAILURE_THRESHOLD: "3"
+  SG_CB_RECOVERY_SECONDS: "15"
+  SG_CACHE_MAX_ENTRIES: "1024"
+  SG_CACHE_TTL_SECONDS: "300"
+  SG_RATE_LIMIT_RPS: "50"
+  SG_RATE_LIMIT_BURST: "100"
+  SG_SIMULATE_LATENCY: "0"

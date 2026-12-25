@@ -1,0 +1,15 @@
+services:
+  streamguard:
+    build: .
+    container_name: streamguard-gateway
+    ports:
+      - "8000:8000"
+    environment:
+      SG_CB_FAILURE_THRESHOLD: "3"
+      SG_CB_RECOVERY_SECONDS: "15"
+      SG_CACHE_MAX_ENTRIES: "512"
+      SG_CACHE_TTL_SECONDS: "300"
+      SG_RATE_LIMIT_RPS: "25"
+      SG_RATE_LIMIT_BURST: "50"
+      SG_SIMULATE_LATENCY: "1"
+    restart: unless-stopped

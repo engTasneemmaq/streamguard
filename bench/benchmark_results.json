@@ -1,0 +1,50 @@
+[
+  {
+    "scenario": "cold_streaming_no_cache",
+    "requests": 120,
+    "concurrency": 12,
+    "throughput_rps": 3052.1,
+    "ttft_p50_ms": 0.06,
+    "ttft_p95_ms": 0.19,
+    "latency_p50_ms": 0.2,
+    "latency_p95_ms": 0.57,
+    "cache_hits": 0,
+    "failovers": 0
+  },
+  {
+    "scenario": "warm_cache_90pct_repeat",
+    "requests": 120,
+    "concurrency": 12,
+    "throughput_rps": 22683.9,
+    "ttft_p50_ms": 0.02,
+    "ttft_p95_ms": 0.05,
+    "latency_p50_ms": 0.02,
+    "latency_p95_ms": 0.19,
+    "cache_hits": 110,
+    "failovers": 0
+  },
+  {
+    "scenario": "primary_503_circuit_failover",
+    "requests": 120,
+    "concurrency": 12,
+    "throughput_rps": 3402.3,
+    "ttft_p50_ms": 0.05,
+    "ttft_p95_ms": 0.18,
+    "latency_p50_ms": 0.2,
+    "latency_p95_ms": 0.48,
+    "cache_hits": 0,
+    "failovers": 120
+  },
+  {
+    "scenario": "midstream_pii_redaction",
+    "requests": 120,
+    "concurrency": 12,
+    "throughput_rps": 3360.1,
+    "ttft_p50_ms": 0.08,
+    "ttft_p95_ms": 0.2,
+    "latency_p50_ms": 0.26,
+    "latency_p95_ms": 0.5,
+    "cache_hits": 0,
+    "failovers": 0
+  }
+]
